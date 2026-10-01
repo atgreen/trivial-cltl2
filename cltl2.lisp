@@ -6,11 +6,11 @@
   (:nicknames #:cltl2)
   (:use #:cl
         #+sbcl #:sb-cltl2
-        ;; TorCL exports the subset of the CLtL2 environment API it can answer
+        ;; EGCL exports the subset of the CLtL2 environment API it can answer
         ;; truthfully: DEFINE-DECLARATION and DECLARATION-INFORMATION. The other
-        ;; names below stay unbound on TorCL rather than being stubbed, so a
+        ;; names below stay unbound on EGCL rather than being stubbed, so a
         ;; caller's FBOUNDP guard reports the truth.
-        #+torcl #:torcl-cltl2
+        #+egcl #:egcl-cltl2
         #+openmcl #:ccl
         #+cmu #:ext
         #+clasp #:clasp-cltl2
