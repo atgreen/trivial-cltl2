@@ -6,6 +6,7 @@
   (:nicknames #:cltl2)
   (:use #:cl
         #+sbcl #:sb-cltl2
+        #+egcl #:egcl-cltl2
         #+openmcl #:ccl
         #+cmu #:ext
         #+clasp #:clasp-cltl2
